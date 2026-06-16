@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("Imagenes/backgrounds/login-background.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+.cuerpo-login{
+    width: 400px;
+    padding: 40px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color:#1f0036;
+    font-size: 32px;
+}
+
+input{
+    margin-bottom: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.8);
+}
+
+button{
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #1f0036;
+    color: rgb(250, 250, 250);
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #1f0036;
+    transform: scale(1.03);
+}
+
+#mensaje{
+    margin-top: 15px;
+    text-align: center;
+    color: white;
+}
+
+.crearcuentalink {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+    color: #1f0036; /* O el color que prefieras */
+    text-decoration: none; /* Quita el subrayado */
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.crearcuentalink:hover {
+    text-decoration: underline;
+}
+
+

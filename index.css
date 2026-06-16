@@ -1,0 +1,530 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+.user-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+.dropdown button {
+    background: #8a2be2;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #111111;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+/*nav*/
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    position: relative;
+    z-index: 100;
+}
+
+#nav-placeholder {
+    min-height: 70px; /* Ajusta este valor a la altura exacta de tu menú */
+    width: 100%;
+}
+
+.menu-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo-nav {
+    height: 40px;
+    width: auto;
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    padding-top: 0;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.nav a:hover {
+    background-color: #9b59ff;
+    color: white;
+}
+
+.login-link {
+    position: static;
+    background-color: #8a2be2;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.login-link:hover {
+    background-color: #9b59ff;
+    color: white;
+}
+
+/*cerrar sesión*/
+.header-container { 
+    position: relative;
+
+}
+
+.login-link {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+
+}
+
+/*header*/
+header{
+    padding: 30px;
+}
+
+.header-content{
+    margin-top: 40px;
+    padding: 50px;
+    background: linear-gradient(135deg,#1f0036,#7b2cff);
+    border-radius: 25px;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: visible;
+}
+
+.header-text{
+    width: 50%;
+    z-index: 2;
+}
+
+.header-text h1{
+    font-family: 'Orbitron', sans-serif;
+    font-size: 70px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px rgba(155, 89, 255, 0.7);
+}
+
+.header-text p{
+    font-size: 22px;
+    color: #d6d6d6;
+    line-height: 1.8;
+}
+
+.header-img{
+    width: 550px;
+    position: absolute;
+    right: -40px;
+    bottom: 0;
+}
+
+.main-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 30px;
+    scroll-margin-top: 50px;
+}
+
+/*seccion historia*/
+.banner-historia {
+    display: block;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(rgba(20, 10, 35, 0.8), rgba(20, 10, 35, 0.8)), 
+                url('Imagenes/pictures-historia-seccion/background-general.png'); /* Opcional: añade una imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #332a45;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #e0e0e0;
+    transition: 0.4s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.banner-historia:hover {
+    border-color: #8a2be2;
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+}
+
+.banner-contenido h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem;
+    margin: 0;
+}
+
+.banner-contenido p {
+    font-family: 'Poppins', sans-serif;
+    color: #a0a0a0;
+    margin-top: 10px;
+}
+
+/*aside*/
+.columna-izquierda{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.content{
+    background: rgba(128, 0, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.seccion-bloque {
+    background: rgba(128, 0, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    margin-bottom: 30px; /* Esto ayuda a separar las secciones */
+}
+
+.social-media{
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.creator-info{
+    width: 350px;
+    height: 100vh;
+    overflow-y: auto;
+
+    background: rgba(128, 0, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+
+    position: sticky;
+    top: 0;
+}
+
+.img-jorge{
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+.social-links a {
+    text-decoration: none;
+    background-color: rgba(155, 89, 255, 0.7);
+    color: white;
+    font-weight: 100;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: rgba(100, 47, 180, 0.9);
+    transform: scale(1.03);
+}
+
+.content h1,
+.seccion-bloque h1,
+.card-personaje h3{
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.fila-personajes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.personajes-card {
+    background-color: rgba(60, 35, 97, 0.7);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card-personaje {
+    width: 280px;
+    text-align: center;
+    background-color: rgba(20, 10, 35, 0.6);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.card-personaje:hover {
+    transform: translateY(-5px);
+}
+
+.card-personaje h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.card-personaje img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card-personaje p {
+    line-height: 1.8;
+    text-align: justify;
+    color: #d8d8d8;
+}
+
+p{
+    line-height: 1.8;
+    color: #d8d8d8;
+}
+
+/*sagas*/
+.saga-card{
+    background-color: rgba(20, 10, 35, 0.7);
+    border-radius: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.saga-header{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.saga-header img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.saga-info h3{
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 10px;
+}
+
+.saga-info p{
+    color: #d8d8d8;
+    line-height: 1.7;
+}
+
+.songs-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.song-card{
+    width: 220px;
+    text-decoration: none;
+    color: white;
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.song-card:hover{
+    transform: translateY(-5px);
+}
+
+.song-card img{
+    width: 100%;
+    display: block;
+}
+
+.song-card p{
+    padding: 10px;
+    text-align: center;
+}
+
+footer{
+    margin-top: 50px;
+    background-color: #24003d;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+        padding: 8px 15px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+        gap: 25px;
+    }
+
+    .header-text {
+        width: 100%;
+    }
+
+    .header-text h1 {
+        font-size: clamp(2rem, 6vw, 3rem);
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    .header-text p {
+        font-size: 1rem;
+        line-height: 1.7;
+        max-width: 600px;
+        margin: auto;
+    }
+
+    .header-img {
+        position: static;
+        width: 85%;
+        max-width: 320px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .main-container {
+        flex-direction: column;
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .creator-info {
+        width: 100%;
+        height: auto;
+        position: static;
+        border-radius: 20px;
+        padding: 20px;
+    }
+
+    .card-personaje,
+    .song-card {
+        width: 100%;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        transition: transform 0.3s ease;
+    }
+
+    .card-personaje:hover,
+    .song-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card-personaje img,
+    .song-card img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    /* Saga */
+    .saga-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .saga-header img {
+        width: 80%;
+        max-width: 280px;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .saga-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    section {
+        padding: 40px 20px;
+    }
+}
+
+/*scrollbar*/
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0712;
+    border-left: 1px solid #332a45;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #332a45;
+    border-radius: 5px;
+    border: 2px solid #0b0712;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8a2be2;
+}
